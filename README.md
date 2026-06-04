@@ -229,7 +229,7 @@ Researching next-gen orbital energy systems:
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tejastro123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="49%" alt="GitHub Stats"/>
-  <img src="https://streak-stats.demolab.com/?user=tejastro123&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tejastro123&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
