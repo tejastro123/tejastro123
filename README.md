@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 <img src="assets/hero-orbit.svg" alt="Mellimpudi Tejas: Physics × Computer Science. A Bloch sphere inside orbital rings." width="100%" />
@@ -212,3 +213,6 @@ I also explain technical ideas and share space and science content.
 &mdash; Carl Sagan
 
 </div>
+=======
+
+>>>>>>> 6cdb48a8a1f3477e88b781d4a29c88251212aa0e
