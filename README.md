@@ -1,307 +1,214 @@
-::: {align="center"}
-`<img src="assets/hero-orbit.svg" alt="Isometric orbital computing visual" width="100%" />`{=html}
+<div align="center">
 
-# MELLIMPUDI TEJAS
+<img src="assets/hero-orbit.svg" alt="Mellimpudi Tejas: Physics × Computer Science. A Bloch sphere inside orbital rings." width="100%" />
 
-### Physics × Computer Science · AI Systems · Quantum Computing · Scientific Computing
-
-**Building at the intersection of computation, intelligence, and the
-physical world.**
+**Physics and Computer Science at BITS Pilani, Hyderabad**
+building quantum software, AI systems and scientific tools.
 
 [Portfolio](https://tejas3806.lovable.app) ·
 [LinkedIn](https://www.linkedin.com/in/mellimpudi-tejas) ·
-[YouTube](https://www.youtube.com/@MELLIMPUDITEJAS-em9ed) ·
-[Instagram](https://www.instagram.com/tejas_astro_x/) ·
-[Email](mailto:tejas.mellimpudi@gmail.com)
+[Email](mailto:tejas.mellimpudi@gmail.com) ·
+[GitHub](https://github.com/tejastro123)
 
-`<img src="https://komarev.com/ghpvc/?username=tejastro123&style=flat-square&color=6d5dfc&label=PROFILE+VIEWS" alt="Profile views" />`{=html}
-:::
+<img src="https://komarev.com/ghpvc/?username=tejastro123&style=flat-square&color=6d5dfc&label=PROFILE+VIEWS" alt="Profile views" />
 
-------------------------------------------------------------------------
+</div>
 
-## 01 / Profile
+> **Open to research internships and lab collaborations** in quantum software, computational physics and AI for science. I can show you working code, live demos and documented experiments, not just a plan. [Write to me](mailto:tejas.mellimpudi@gmail.com).
 
-I'm **Mellimpudi Tejas**, a **Physics and Computer Science student at
-BITS Pilani, Hyderabad**. I'm interested in how computation can help us
-understand, model, and build complex systems --- from quantum circuits
-and intelligent software to scientific simulations and space-energy
-concepts.
+---
 
-My work and learning sit across three connected layers:
+## The short version
 
--   **Theory:** physics, quantum information, algorithms, and
-    mathematical modelling.
--   **Engineering:** software architecture, compilers, distributed
-    systems, and developer tools.
--   **Experimentation:** machine learning, scientific data pipelines,
-    simulation, and research prototypes.
+A quantum program begins as an idea in someone's head and ends as a pulse on a chip. Between the two sits a stack most people never see: a language, a compiler, a simulator, a debugger, a link to real hardware.
 
-I enjoy taking ideas from first principles, turning them into working
-systems, and documenting the process so that others can learn from it.
+I'm a physicist-in-training who learned to build software, and I'm building that stack one layer at a time. First a language and compiler ([QUCPL](https://github.com/tejastro123/MY-QUCPL)), then an IDE that lets you step through a circuit gate by gate and send it to IBM Quantum hardware ([QUICKIDE](https://github.com/tejastro123/QUICKIDE)). Alongside it, I study how intelligent systems and scientific data pipelines work, because the same habit applies everywhere: start from first principles, build the smallest working version, measure honestly, write it down.
 
-> **Current direction:** research-oriented engineering across AI,
-> quantum computing, and computational science.
+---
 
-------------------------------------------------------------------------
+## Goal and progress
 
-## 02 / The research & engineering map
+**Goal:** become a research-oriented engineer who works across quantum computing, AI and computational science, and who can take an idea all the way from equations to a tool other people can use.
 
-::: {align="center"}
-`<img src="assets/research-map.svg" alt="Isometric map connecting physics, AI, systems engineering, and space technology" width="100%" />`{=html}
-:::
+**How the pieces connect.** This is the path a program takes through the quantum tooling I've built:
 
-  -----------------------------------------------------------------------
-  Domain                              Questions I like exploring
-  ----------------------------------- -----------------------------------
-  **Artificial Intelligence**         How can models become more capable,
-                                      efficient, interpretable, and
-                                      useful in real systems?
+```mermaid
+flowchart LR
+    A[QuCPL program] --> B[Parser and compiler]
+    B --> C[OpenQASM 3.0]
+    C --> D[Qiskit simulator<br/>ideal or noisy]
+    C --> E[IBM Quantum hardware]
+    D --> F[Statevector, histograms,<br/>circuit diagrams]
+    E --> F
+```
 
-  **Quantum Computing**               How should quantum programs be
-                                      represented, compiled, optimized,
-                                      and simulated?
+**Where things stand:**
 
-  **Scientific Computing**            How can computation turn physical
-                                      theories and observational data
-                                      into testable models?
+| Track | What exists today | Status |
+|---|---|---|
+| Quantum language and compiler | QUCPL, with six weekly build stages, a final project, Bloch-sphere visuals, a teleportation demo and an OpenQASM converter | Built, [live demo](https://my-qucpl.vercel.app) |
+| Quantum development environment | QUICKIDE 2.0, a full-stack IDE with gate-level debugging and IBM Quantum job submission | Built (v2.0) |
+| Production AI backend | Prod-API-RAG | Public repository |
+| Quantum experiments | Quantum-Projects | Public repository, growing |
+| Vision, space energy, data, robotics | See [research tracks](#research-tracks) | Exploring |
 
-  **Systems Engineering**             How do we build reliable, scalable
-                                      software infrastructure around
-                                      complex workloads?
+---
 
-  **Space Technology**                What engineering and computational
-                                      challenges shape future space-based
-                                      energy systems?
-  -----------------------------------------------------------------------
+## Featured work
 
-------------------------------------------------------------------------
+### ⚛️ QUCPL: a quantum programming language and toolchain
 
-## 03 / Selected projects & research directions
+A custom-designed language with a compiler, simulator, visualizer and OpenQASM interoperability. It grew out of a six-week build plan and a final project, and includes Bloch-sphere visualizations, a teleportation example and a format converter.
 
-The projects below represent a mix of active development, research
-exploration, and longer-term engineering directions. Their scope may
-evolve as experiments and implementation progress.
+[Repository](https://github.com/tejastro123/MY-QUCPL) · [Live demo](https://my-qucpl.vercel.app)
 
-### ⚛️ QUCPL --- Quantum Computing Programming Language
+---
 
-A proposed quantum software ecosystem exploring the path from a
-high-level quantum program to an executable circuit.
+### ⚡ QUICKIDE 2.0: an IDE for quantum circuits
 
--   Domain-specific language and quantum program representation
--   Compiler pipeline and quantum-gate optimization
--   Circuit simulation and visualization
--   Hybrid classical--quantum execution concepts
+A full-stack environment for writing, debugging, simulating and running quantum programs written in QuCPL.
 
-**Exploring:** Python · C++ · LLVM concepts · Qiskit · compiler design
+- **Editor:** Monaco-based, with QuCPL syntax highlighting and gate-level autocomplete.
+- **Debugger:** step through a circuit and inspect the statevector and amplitudes after each gate.
+- **Simulation:** ideal or noisy (hardware-style noise models), with automatic transpilation to OpenQASM 3.0.
+- **Hardware:** submit jobs to IBM Quantum processors and track results from a job dashboard.
+- **Stack:** React · Node.js/Express · Flask with Qiskit · MongoDB · JWT authentication · Docker · GitHub Actions.
 
-------------------------------------------------------------------------
+```
+// A Bell state in QuCPL
+qubit q0, q1;
+qop h q0;
+qop cx q0, q1;
+measure q0, q1 -> c0, c1;
+```
 
-### 🧠 VisionPilot AI --- Computer Vision Research
+[Repository](https://github.com/tejastro123/QUICKIDE)
 
-A research-oriented computer-vision learning and development track,
-progressing from a custom CNN to more advanced architectures and
-evaluation workflows.
+---
 
--   Custom CNN implementation and training pipeline
--   Backpropagation, optimization, and experiment tracking
--   Architecture studies: VGG, ResNet, and MobileNet-style designs
--   Efficient model development under limited GPU memory
+### 🧠 Prod-API-RAG: retrieval-augmented generation as an API
 
-**Exploring:** Python · PyTorch · CUDA · NumPy · computer vision
+A production-oriented RAG service, focused on turning a language-model prototype into something that can be called, tested and deployed.
 
-------------------------------------------------------------------------
+[Repository](https://github.com/tejastro123/Prod-API-RAG)
 
-### 🛰️ Space-Based Solar Power (SBSP) --- Research Exploration
+---
 
-Exploring computational and systems-level concepts for collecting solar
-energy in orbit and transmitting power to Earth.
+### 🔬 Quantum-Projects: a lab notebook in code
 
--   Wireless power transmission architectures
--   Rectenna and receiver-array concepts
--   Solar-cell and energy-conversion considerations
--   Environmental and system-level simulation questions
+Circuits, algorithms and experiments collected in one place, added to as I learn.
 
-**Exploring:** scientific modelling · Python · C++ · MATLAB
+[Repository](https://github.com/tejastro123/Quantum-Projects)
 
-------------------------------------------------------------------------
+---
 
-### 🌧️ NASA GPM IMERG --- Rainfall Data Processing
+## Research tracks
 
-A scientific-data pipeline direction focused on processing satellite
-precipitation products and deriving regional rainfall indicators.
+These are directions I'm actively exploring. They are earlier-stage than the projects above, and I label them that way on purpose.
 
--   Read daily IMERG NetCDF data
--   Apply Telangana spatial filtering
--   Aggregate daily, weekly, and monthly precipitation
--   Generate district-level statistics and rainfall anomalies
--   Export analysis-ready CSV and NetCDF outputs
+| Track | Question behind it | Status |
+|---|---|---|
+| **VisionPilot AI** | How far can a custom CNN go, and what do VGG, ResNet and MobileNet-style designs buy under limited GPU memory? | Exploring (PyTorch) |
+| **Space-Based Solar Power** | What do wireless power transmission, rectenna arrays and energy conversion look like as a computational model? | Exploring |
+| **NASA GPM IMERG** | Can daily satellite rainfall be turned into district-level statistics and anomalies for Telangana? | Exploring (NetCDF, Python) |
+| **AetherAI** | How should tool-using agents and retrieval workflows be coordinated and observed? | Exploring |
+| **ECG machine learning** | How reliably can signals be classified, and how should models be evaluated? | Exploring |
+| **AURORA robotics** | Can a research mobile robot be developed simulation-first? | Exploring |
 
-**Exploring:** Python · NetCDF4 · geospatial data · scientific computing
+---
 
-------------------------------------------------------------------------
+## The map
 
-### 🤖 AetherAI --- Distributed AI Agent Platform
+<div align="center">
+<img src="assets/research-map.svg" alt="Computation at the centre, linked to artificial intelligence, quantum computing, scientific computing, systems engineering and space technology." width="100%" />
+</div>
 
-A systems direction for coordinating tool-using agents and
-retrieval-augmented workflows.
+---
 
--   Multi-agent orchestration and tool-calling patterns
--   Retrieval-augmented generation (RAG) pipelines
--   Distributed task execution and memory concepts
--   Workflow observability and monitoring
+## Currently
 
-**Exploring:** Python · FastAPI · vector search · distributed systems
+- Extending the QUCPL and QUICKIDE toolchain
+- Studying CNN architectures for VisionPilot AI
+- Reproducing results from quantum algorithm papers
+- Building a data pipeline for NASA IMERG rainfall products
 
-------------------------------------------------------------------------
+---
 
-### 🧪 Other areas of exploration
+## Toolkit
 
--   **ECG machine learning:** signal-based classification and model
-    evaluation.
--   **AURORA robotics:** simulation-first development of a
-    research-oriented mobile robot.
--   **Quantum algorithms:** circuit construction, simulation, and
-    reproduction of research results.
+I choose tools to fit the problem. These are the ones my projects actually use.
 
-------------------------------------------------------------------------
-
-## 04 / Technical toolkit
-
-I use tools according to the problem rather than treating a technology
-list as a checklist. The categories below summarize the stack
-represented in my projects and learning work.
-
-### Languages
-
-```{=html}
 <p>
-```
-`<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts&theme=dark" alt="Python, C++, C, Java, JavaScript, TypeScript" />`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,pytorch,opencv,react,nodejs,fastapi,flask,mongodb,docker,git,github,linux,vercel&theme=dark" alt="Python, C++, JavaScript, TypeScript, PyTorch, OpenCV, React, Node.js, FastAPI, Flask, MongoDB, Docker, Git, GitHub, Linux, Vercel" />
 </p>
-```
-### AI, machine learning & scientific computing
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, OpenCV" />`{=html}
-```{=html}
-</p>
-```
-`NumPy` · `Pandas` · `scikit-learn` · `Qiskit` · `MATLAB` · `NetCDF`
+`Qiskit` · `OpenQASM 3.0` · `NumPy` · `scikit-learn` · `NetCDF4` · `MATLAB` · `REST APIs` · `RAG` · `GitHub Actions`
 
-### Application & backend engineering
+---
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,html,css&theme=dark" alt="React, Next.js, Node.js, FastAPI, HTML, CSS" />`{=html}
-```{=html}
-</p>
-```
-`REST APIs` · `WebSockets` · `RAG` · `LLM applications`
+## How I build
 
-### Data, infrastructure & developer tools
+<div align="center">
+<img src="assets/build-pipeline.svg" alt="Understand, model, implement, measure, document, then loop back to understand." width="100%" />
+</div>
 
-```{=html}
-<p>
-```
-`<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,kubernetes,aws,linux,git,github&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Redis, Docker, Kubernetes, AWS, Linux, Git, GitHub" />`{=html}
-```{=html}
-</p>
-```
-`Distributed systems` · `System design` · `Concurrency` · `CI/CD` ·
-`HPC concepts`
+I value clear technical writing, reproducible experiments, useful abstractions and honest reporting of limitations.
 
-### Quantum & systems foundations
+---
 
-`Quantum information` · `Quantum circuits` · `Compiler design` ·
-`Circuit optimization` · `Simulation` · `Algorithms` ·
-`Computer architecture`
+## Research interests
 
-------------------------------------------------------------------------
+- Quantum computing, quantum algorithms and compiler optimization
+- Quantum machine learning and quantum information science
+- Deep learning and efficient computer-vision systems
+- AI-assisted scientific discovery
+- Distributed systems and intelligent agent architectures
+- High-performance and scientific computing
+- Space-based energy systems and computational modelling
 
-## 05 / How I approach building
+---
 
-::: {align="center"}
-`<img src="assets/build-pipeline.svg" alt="Build process: understand, model, implement, evaluate, iterate" width="100%" />`{=html}
-:::
+## GitHub activity
 
-1.  **Understand the problem** --- define the objective, constraints,
-    and measurable outcome.
-2.  **Build the model** --- translate the problem into mathematics,
-    algorithms, or a system design.
-3.  **Implement deliberately** --- create a minimal working version
-    before expanding scope.
-4.  **Measure and validate** --- test correctness, performance, and
-    limitations.
-5.  **Document and iterate** --- record findings, improve the design,
-    and share reproducible work.
+<div align="center">
+<a href="https://github.com/tejastro123">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tejastro123&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=8b7cff&icon_color=55d6be&text_color=c9d1d9&bg_color=00000000" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/tejastro123">
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=tejastro123&hide_border=true&theme=transparent&background=00000000&ring=8b7cff&fire=55d6be&currStreakLabel=8b7cff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+</a>
 
-I value clear technical writing, reproducible experiments, useful
-abstractions, and honest reporting of limitations.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejastro123&layout=donut-vertical&hide_border=true&theme=transparent&title_color=8b7cff&text_color=c9d1d9&bg_color=00000000&langs_count=8" height="190" alt="Most used languages" />
 
-------------------------------------------------------------------------
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tejastro123&bg_color=00000000&color=c9d1d9&line=8b7cff&point=55d6be&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+</div>
 
-## 06 / GitHub activity
+---
 
-::: {align="center"}
-`<a href="https://github.com/tejastro123">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=tejastro123&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=8b7cff&icon_color=55d6be&text_color=c9d1d9&bg_color=00000000" alt="GitHub statistics" />`{=html}
-`</a>`{=html} `<a href="https://github.com/tejastro123">`{=html}
-`<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=tejastro123&hide_border=true&theme=transparent&background=00000000&ring=8b7cff&fire=55d6be&currStreakLabel=8b7cff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />`{=html}
-`</a>`{=html}
+## Let's build something meaningful
 
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejastro123&layout=donut-vertical&hide_border=true&theme=transparent&title_color=8b7cff&text_color=c9d1d9&bg_color=00000000&langs_count=8" height="190" alt="Most used languages" />`{=html}
+If you run a lab, lead a research group, or are building something at the edge of quantum, AI or scientific software, I'd like to hear from you. I'm looking for projects that pair strong fundamentals with real implementation, and I bring code that already runs.
 
-`<img src="https://github-readme-activity-graph.vercel.app/graph?username=tejastro123&bg_color=00000000&color=c9d1d9&line=8b7cff&point=55d6be&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />`{=html}
-:::
+<div align="center">
 
-------------------------------------------------------------------------
-
-## 07 / Research interests
-
--   Quantum computing, quantum algorithms, and compiler optimization
--   Quantum machine learning and quantum information science
--   Deep learning and efficient computer-vision systems
--   AI-assisted scientific discovery
--   Distributed systems and intelligent agent architectures
--   High-performance and scientific computing
--   Space-based energy systems and computational modelling
-
-------------------------------------------------------------------------
-
-## 08 / Beyond the terminal
-
-I also enjoy communicating technical ideas and making complex topics
-more approachable.
-
--   **YouTube:** [Mellimpudi
-    Tejas](https://www.youtube.com/@MELLIMPUDITEJAS-em9ed)
--   **Instagram:**
-    [@tejas_astro_x](https://www.instagram.com/tejas_astro_x/)
-
-------------------------------------------------------------------------
-
-## 09 / Let's build something meaningful
-
-I'm open to thoughtful conversations and collaborations around **AI/ML,
-quantum computing, scientific software, systems engineering, and space
-technology** --- especially projects that combine strong fundamentals
-with real implementation.
-
-::: {align="center"}
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mellimpudi-tejas)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejas.mellimpudi@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-6d5dfc?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tejas3806.lovable.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejastro123)
 
-`<br/>`{=html}
+</div>
 
-*"The cosmos is within us. We are made of star-stuff."*\
---- Carl Sagan
+---
 
-**Thanks for visiting. Explore a repository, open an issue, or say
-hello.**
-:::
+## Beyond the terminal
+
+I also explain technical ideas and share space and science content.
+
+[YouTube](https://www.youtube.com/@MELLIMPUDITEJAS-em9ed) · [Instagram @tejas_astro_x](https://www.instagram.com/tejas_astro_x/)
+
+<div align="center">
+
+*"The cosmos is within us. We are made of star-stuff."*
+&mdash; Carl Sagan
+
+</div>
