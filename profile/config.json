@@ -1,0 +1,122 @@
+{
+  "githubUsername": "tejastro123",
+  "shortName": "TEJAS",
+  "fullName": "Mellimpudi Tejas",
+  "role": "Physics & Computer Science student building quantum software, AI systems and scientific computing.",
+  "location": "Hyderabad, India",
+  "about": [
+    {
+      "message": "Extending the QUCPL language and QUICKIDE quantum IDE",
+      "date": "NOW",
+      "kind": "build"
+    },
+    {
+      "message": "Studying CNN architectures and reproducing quantum algorithms",
+      "date": "THIS WEEK",
+      "kind": "learn"
+    },
+    {
+      "message": "Built a compiler toolchain and gate-level quantum IDE",
+      "date": "SHIPPED",
+      "kind": "release"
+    },
+    {
+      "message": "Started building at the intersection of physics and code",
+      "date": "FOUNDATIONS",
+      "kind": "origin"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Flask", "icon": "siFlask" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Vercel", "icon": "siVercel" }
+  ],
+  "projects": [
+    {
+      "name": "MY-QUCPL",
+      "url": "https://github.com/tejastro123/MY-QUCPL",
+      "description": "A custom quantum programming language and toolchain with compilation, simulation, visualization and OpenQASM interoperability.",
+      "language": null,
+      "tags": ["COMPILER", "QUANTUM", "OPENQASM"]
+    },
+    {
+      "name": "QUICKIDE",
+      "url": "https://github.com/tejastro123/QUICKIDE",
+      "description": "A full-stack IDE for writing, debugging and simulating quantum programs, with IBM Quantum hardware support.",
+      "language": null,
+      "tags": ["IDE", "QISKIT", "FULL-STACK"]
+    },
+    {
+      "name": "Quantum-Projects",
+      "url": "https://github.com/tejastro123/Quantum-Projects",
+      "description": "A collection of quantum computing projects, algorithm experiments and simulator work.",
+      "language": null,
+      "tags": ["ALGORITHMS", "SIMULATION", "QUANTUM"]
+    },
+    {
+      "name": "BasicGPT",
+      "url": "https://github.com/tejastro123/BasicGPT",
+      "description": "A small GPT-style transformer built from scratch in PyTorch, with tokenizers, training and fine-tuning.",
+      "language": null,
+      "tags": ["PYTORCH", "TRANSFORMER", "LLM"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "label": "@tejas_astro_x",
+      "url": "https://www.instagram.com/tejas_astro_x/",
+      "icon": "siInstagram"
+    },
+    {
+      "name": "GitHub",
+      "label": "tejastro123",
+      "url": "https://github.com/tejastro123",
+      "icon": "siGithub"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "mellimpudi-tejas",
+      "url": "https://www.linkedin.com/in/mellimpudi-tejas",
+      "icon": "siLinkedin"
+    },
+    {
+      "name": "Email",
+      "label": "Say hello",
+      "url": "mailto:tejas.mellimpudi@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "photoPath": "profile/photo.jpg",
+  "fontPath": "profile/fonts/JetBrainsMono-Regular.ttf",
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    },
+    "accent": "#E1141A"
+  }
+}

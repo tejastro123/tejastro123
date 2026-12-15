@@ -1,0 +1,21 @@
+{
+  "name": "tejastro123-square-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated, contribution-square GitHub profile README generator for tejastro123.",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node preview-server.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.9.0"
+  }
+}

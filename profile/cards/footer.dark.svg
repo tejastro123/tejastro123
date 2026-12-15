@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="178" viewBox="0 0 1280 178" role="img" aria-labelledby="title desc">
+      <title id="title">Everything up-to-date · footer</title><desc id="desc">A terminal-style git push command, square progress bar and completion message.</desc>
+      <defs>
+        <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#140A0B" stop-opacity="0"/><stop offset=".45" stop-color="#FBF3EC" stop-opacity=".2"/><stop offset="1" stop-color="#140A0B" stop-opacity="0"/></linearGradient>
+      </defs>
+      <style>
+    .mono{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+    .card{fill:#140A0B;stroke:#2E1A1C;stroke-width:2}
+    .primary{fill:#FBF3EC}
+    .secondary{fill:#A98F8B}
+    .muted{fill:#A98F8B;opacity:.72}
+    .micro{font-size:12px;letter-spacing:2px}
+    .eyebrow{font-size:14px;letter-spacing:3px;font-weight:700}
+    .heading{font-size:28px;font-weight:800;letter-spacing:-.8px}
+    .body{font-size:17px}
+    .small{font-size:14px}
+    .tile{transform-box:fill-box;transform-origin:center;animation:square-cycle 12.8s ease-in-out infinite;animation-delay:calc(var(--i,0) * .0015s)}
+    .flip{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12.8s ease-in-out infinite;animation-delay:calc(var(--i,0) * .12s)}
+    .branch{stroke-dasharray:420;stroke-dashoffset:420;animation:branch-draw 12.8s ease-in-out infinite}
+    .sweep{animation:sweep-across 12.8s ease-in-out infinite;opacity:0}
+    .number{font-weight:800;letter-spacing:-1.2px}
+    @keyframes square-cycle{
+      0%,18%{opacity:0;transform:translateY(-10px) scale(.58)}
+      34%,75%{opacity:1;transform:translateY(0) scale(1)}
+      82%,94%{opacity:0;transform:translateY(7px) scale(.58)}
+      100%{opacity:1;transform:translateY(0) scale(1)}
+    }
+    @keyframes flip-cycle{
+      0%,18%{opacity:0;transform:scaleX(.08)}
+      34%,75%{opacity:1;transform:scaleX(1)}
+      82%,94%{opacity:0;transform:scaleX(.08)}
+      100%{opacity:1;transform:scaleX(1)}
+    }
+    @keyframes branch-draw{
+      0%,10%{stroke-dashoffset:420}
+      30%,76%{stroke-dashoffset:0}
+      84%,100%{stroke-dashoffset:420}
+    }
+    @keyframes sweep-across{
+      0%,42%{transform:translateX(-110%);opacity:0}
+      48%{opacity:.55}
+      60%{transform:translateX(110%);opacity:0}
+      100%{transform:translateX(110%);opacity:0}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .tile,.flip{opacity:1!important;transform:none!important}
+      .branch{stroke-dashoffset:0!important}
+      .sweep{display:none!important}
+    }
+  </style>
+      <rect class="card" x="1" y="1" width="1278" height="176" rx="22"/>
+    <text x="48" y="45" class="secondary mono eyebrow" font-size="12" >07 / DEPLOY</text><text x="48" y="88" class="primary mono" font-size="22" >$ git push origin main</text><rect x="48" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:0" /><rect x="67" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:1" /><rect x="86" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:2" /><rect x="105" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:3" /><rect x="124" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:4" /><rect x="143" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:5" /><rect x="162" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:6" /><rect x="181" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:7" /><rect x="200" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:8" /><rect x="219" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:9" /><rect x="238" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:10" /><rect x="257" y="111" width="14" height="14" rx="3" fill="#24100F" class="tile" style="--i:11" /><rect x="276" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:12" /><rect x="295" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:13" /><rect x="314" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:14" /><rect x="333" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:15" /><rect x="352" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:16" /><rect x="371" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:17" /><rect x="390" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:18" /><rect x="409" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:19" /><rect x="428" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:20" /><rect x="447" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:21" /><rect x="466" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:22" /><rect x="485" y="111" width="14" height="14" rx="3" fill="#5A0D12" class="tile" style="--i:23" /><rect x="504" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:24" /><rect x="523" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:25" /><rect x="542" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:26" /><rect x="561" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:27" /><rect x="580" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:28" /><rect x="599" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:29" /><rect x="618" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:30" /><rect x="637" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:31" /><rect x="656" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:32" /><rect x="675" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:33" /><rect x="694" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:34" /><rect x="713" y="111" width="14" height="14" rx="3" fill="#9A1218" class="tile" style="--i:35" /><rect x="732" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:36" /><rect x="751" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:37" /><rect x="770" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:38" /><rect x="789" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:39" /><rect x="808" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:40" /><rect x="827" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:41" /><rect x="846" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:42" /><rect x="865" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:43" /><rect x="884" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:44" /><rect x="903" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:45" /><rect x="922" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:46" /><rect x="941" y="111" width="14" height="14" rx="3" fill="#E1141A" class="tile" style="--i:47" /><rect x="960" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:48" /><rect x="979" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:49" /><rect x="998" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:50" /><rect x="1017" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:51" /><rect x="1036" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:52" /><rect x="1055" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:53" /><rect x="1074" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:54" /><rect x="1093" y="111" width="14" height="14" rx="3" fill="#FF5A5E" class="tile" style="--i:55" /><text x="48" y="157" class="primary mono eyebrow" font-size="12" >EVERYTHING UP-TO-DATE</text><text x="1230" y="157" class="secondary mono" font-size="11" text-anchor="end">TEJAS / MAIN</text></svg>

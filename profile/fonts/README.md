@@ -1,0 +1,1 @@
+Place `JetBrainsMono-Regular.ttf` in this folder to embed per-card character subsets into every generated SVG. The generator only reads the file; it does not redistribute or commit the font. Use a copy whose license permits embedding.

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="title desc">
+      <title id="title">About · commit log</title><desc id="desc">A git-log-inspired timeline of current work, learning, shipped work and foundations.</desc>
+      <defs>
+        <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#140A0B" stop-opacity="0"/><stop offset=".45" stop-color="#FBF3EC" stop-opacity=".2"/><stop offset="1" stop-color="#140A0B" stop-opacity="0"/></linearGradient>
+      </defs>
+      <style>
+    .mono{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+    .card{fill:#140A0B;stroke:#2E1A1C;stroke-width:2}
+    .primary{fill:#FBF3EC}
+    .secondary{fill:#A98F8B}
+    .muted{fill:#A98F8B;opacity:.72}
+    .micro{font-size:12px;letter-spacing:2px}
+    .eyebrow{font-size:14px;letter-spacing:3px;font-weight:700}
+    .heading{font-size:28px;font-weight:800;letter-spacing:-.8px}
+    .body{font-size:17px}
+    .small{font-size:14px}
+    .tile{transform-box:fill-box;transform-origin:center;animation:square-cycle 12.8s ease-in-out infinite;animation-delay:calc(var(--i,0) * .0015s)}
+    .flip{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12.8s ease-in-out infinite;animation-delay:calc(var(--i,0) * .12s)}
+    .branch{stroke-dasharray:420;stroke-dashoffset:420;animation:branch-draw 12.8s ease-in-out infinite}
+    .sweep{animation:sweep-across 12.8s ease-in-out infinite;opacity:0}
+    .number{font-weight:800;letter-spacing:-1.2px}
+    @keyframes square-cycle{
+      0%,18%{opacity:0;transform:translateY(-10px) scale(.58)}
+      34%,75%{opacity:1;transform:translateY(0) scale(1)}
+      82%,94%{opacity:0;transform:translateY(7px) scale(.58)}
+      100%{opacity:1;transform:translateY(0) scale(1)}
+    }
+    @keyframes flip-cycle{
+      0%,18%{opacity:0;transform:scaleX(.08)}
+      34%,75%{opacity:1;transform:scaleX(1)}
+      82%,94%{opacity:0;transform:scaleX(.08)}
+      100%{opacity:1;transform:scaleX(1)}
+    }
+    @keyframes branch-draw{
+      0%,10%{stroke-dashoffset:420}
+      30%,76%{stroke-dashoffset:0}
+      84%,100%{stroke-dashoffset:420}
+    }
+    @keyframes sweep-across{
+      0%,42%{transform:translateX(-110%);opacity:0}
+      48%{opacity:.55}
+      60%{transform:translateX(110%);opacity:0}
+      100%{transform:translateX(110%);opacity:0}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .tile,.flip{opacity:1!important;transform:none!important}
+      .branch{stroke-dashoffset:0!important}
+      .sweep{display:none!important}
+    }
+  </style>
+      <rect class="card" x="1" y="1" width="1278" height="328" rx="22"/>
+    <text x="48" y="48" class="secondary mono eyebrow" font-size="13" >01 / ABOUT</text><text x="48" y="84" class="primary mono heading" font-size="28" >A short git log</text><rect x="1204" y="42" width="28" height="8" rx="4" fill="#E1141A" class="" /><text x="48" y="113" class="secondary mono micro" font-size="11" >commit  branch</text><path class="branch" d="M76 128V292" stroke="#E1141A" stroke-width="3" fill="none"/><rect x="68" y="138" width="16" height="16" rx="3" fill="#5A0D12" class="tile" style="--i:0" /><text x="112" y="149" class="secondary mono" font-size="13" >2ab41a1</text><text x="205" y="149" class="primary mono" font-size="17" >Extending the QUCPL language and QUICKIDE quantum IDE  (HEAD -&gt; main)</text><text x="1190" y="149" class="secondary mono" font-size="12" text-anchor="end">NOW</text><rect x="68" y="186" width="16" height="16" rx="3" fill="#9A1218" class="tile" style="--i:1" /><text x="112" y="197" class="secondary mono" font-size="13" >be7d031</text><text x="205" y="197" class="primary mono" font-size="17" >Studying CNN architectures and reproducing quantum algorithms</text><text x="1190" y="197" class="secondary mono" font-size="12" text-anchor="end">THIS WEEK</text><rect x="68" y="234" width="16" height="16" rx="3" fill="#E1141A" class="tile" style="--i:2" /><text x="112" y="245" class="secondary mono" font-size="13" >860f9a9</text><text x="205" y="245" class="primary mono" font-size="17" >Built a compiler toolchain and gate-level quantum IDE</text><text x="1190" y="245" class="secondary mono" font-size="12" text-anchor="end">SHIPPED</text><rect x="68" y="282" width="16" height="16" rx="3" fill="#FF5A5E" class="tile" style="--i:3" /><text x="112" y="293" class="secondary mono" font-size="13" >93060fd</text><text x="205" y="293" class="primary mono" font-size="17" >Started building at the intersection of physics and code</text><text x="1190" y="293" class="secondary mono" font-size="12" text-anchor="end">FOUNDATIONS</text><text x="48" y="310" class="muted mono" font-size="11" >4 commits · newest first · messages come from profile/config.json</text></svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="238" viewBox="0 0 630 238" role="img" aria-labelledby="title desc">
+      <title id="title">BasicGPT · selected GitHub repository</title><desc id="desc">A small GPT-style transformer built from scratch in PyTorch, with tokenizers, training and fine-tuning.</desc>
+      <defs>
+        <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#FBF3EC" stop-opacity="0"/><stop offset=".45" stop-color="#1E0B0C" stop-opacity=".2"/><stop offset="1" stop-color="#FBF3EC" stop-opacity="0"/></linearGradient>
+      </defs>
+      <style>
+    .mono{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+    .card{fill:#FBF3EC;stroke:#EAD3CC;stroke-width:2}
+    .primary{fill:#1E0B0C}
+    .secondary{fill:#7A5E5A}
+    .muted{fill:#7A5E5A;opacity:.72}
+    .micro{font-size:12px;letter-spacing:2px}
+    .eyebrow{font-size:14px;letter-spacing:3px;font-weight:700}
+    .heading{font-size:28px;font-weight:800;letter-spacing:-.8px}
+    .body{font-size:17px}
+    .small{font-size:14px}
+    .tile{transform-box:fill-box;transform-origin:center;animation:square-cycle 12.8s ease-in-out infinite;animation-delay:calc(var(--i,0) * .0015s)}
+    .flip{transform-box:fill-box;transform-origin:center;animation:flip-cycle 12.8s ease-in-out infinite;animation-delay:calc(var(--i,0) * .12s)}
+    .branch{stroke-dasharray:420;stroke-dashoffset:420;animation:branch-draw 12.8s ease-in-out infinite}
+    .sweep{animation:sweep-across 12.8s ease-in-out infinite;opacity:0}
+    .number{font-weight:800;letter-spacing:-1.2px}
+    @keyframes square-cycle{
+      0%,18%{opacity:0;transform:translateY(-10px) scale(.58)}
+      34%,75%{opacity:1;transform:translateY(0) scale(1)}
+      82%,94%{opacity:0;transform:translateY(7px) scale(.58)}
+      100%{opacity:1;transform:translateY(0) scale(1)}
+    }
+    @keyframes flip-cycle{
+      0%,18%{opacity:0;transform:scaleX(.08)}
+      34%,75%{opacity:1;transform:scaleX(1)}
+      82%,94%{opacity:0;transform:scaleX(.08)}
+      100%{opacity:1;transform:scaleX(1)}
+    }
+    @keyframes branch-draw{
+      0%,10%{stroke-dashoffset:420}
+      30%,76%{stroke-dashoffset:0}
+      84%,100%{stroke-dashoffset:420}
+    }
+    @keyframes sweep-across{
+      0%,42%{transform:translateX(-110%);opacity:0}
+      48%{opacity:.55}
+      60%{transform:translateX(110%);opacity:0}
+      100%{transform:translateX(110%);opacity:0}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .tile,.flip{opacity:1!important;transform:none!important}
+      .branch{stroke-dashoffset:0!important}
+      .sweep{display:none!important}
+    }
+  </style>
+      <rect class="card" x="1" y="1" width="628" height="236" rx="22"/>
+    <text x="42" y="42" class="secondary mono eyebrow" font-size="11" >REPO 04 / 04</text><text x="42" y="83" class="primary mono heading" font-size="27" >BasicGPT</text><text x="42" y="121" class="secondary mono" font-size="12" >A small GPT-style transformer built from scratch in PyTorch, with</text><text x="42" y="142" class="secondary mono" font-size="12" >tokenizers, training and fine-tuning.</text><rect x="42" y="169" width="10" height="10" rx="5" fill="#E1141A" class="" /><text x="60" y="179" class="secondary mono micro" font-size="10" >LANGUAGE ON LIVE SYNC</text><rect x="42" y="198" width="78" height="24" rx="7" fill="#F1E2DD" class="" /><text x="81" y="214" class="primary mono micro" font-size="9" text-anchor="middle">PYTORCH</text><rect x="192" y="198" width="110" height="24" rx="7" fill="#F7C6BF" class="" /><text x="247" y="214" class="primary mono micro" font-size="9" text-anchor="middle">TRANSFORMER</text><rect x="342" y="198" width="68" height="24" rx="7" fill="#F1E2DD" class="" /><text x="376" y="214" class="primary mono micro" font-size="9" text-anchor="middle">LLM</text><path d="M572 29h16v16M588 29L570 47" fill="none" stroke="#1E0B0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
