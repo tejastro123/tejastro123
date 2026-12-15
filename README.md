@@ -1,10 +1,11 @@
-<<<<<<< HEAD
 <div align="center">
 
-<img src="assets/hero-orbit.svg" alt="Mellimpudi Tejas: Physics × Computer Science. A Bloch sphere inside orbital rings." width="100%" />
+<img src="assets/hero-orbit.svg" alt="Mellimpudi Tejas: Physics and Computer Science at BITS Pilani. A Bloch sphere inside orbital rings." width="100%" />
 
-**Physics and Computer Science at BITS Pilani, Hyderabad**
-building quantum software, AI systems and scientific tools.
+### Quantum software · AI systems · Scientific computing
+
+Physics and Computer Science student at **BITS Pilani, Hyderabad**,
+turning ideas from first principles into tools that run.
 
 [Portfolio](https://tejas3806.lovable.app) ·
 [LinkedIn](https://www.linkedin.com/in/mellimpudi-tejas) ·
@@ -15,110 +16,63 @@ building quantum software, AI systems and scientific tools.
 
 </div>
 
-> **Open to research internships and lab collaborations** in quantum software, computational physics and AI for science. I can show you working code, live demos and documented experiments, not just a plan. [Write to me](mailto:tejas.mellimpudi@gmail.com).
+> **Open to research internships and lab collaborations** in quantum software, computational physics and AI for science. I bring working code, live demos and documented experiments, not just a plan. [Write to me](mailto:tejas.mellimpudi@gmail.com).
 
 ---
 
-## The short version
+## About me
 
-A quantum program begins as an idea in someone's head and ends as a pulse on a chip. Between the two sits a stack most people never see: a language, a compiler, a simulator, a debugger, a link to real hardware.
+I'm **Mellimpudi Tejas**, a Physics and Computer Science student at BITS Pilani, Hyderabad, with family roots in Andhra Pradesh, India.
 
-I'm a physicist-in-training who learned to build software, and I'm building that stack one layer at a time. First a language and compiler ([QUCPL](https://github.com/tejastro123/MY-QUCPL)), then an IDE that lets you step through a circuit gate by gate and send it to IBM Quantum hardware ([QUICKIDE](https://github.com/tejastro123/QUICKIDE)). Alongside it, I study how intelligent systems and scientific data pipelines work, because the same habit applies everywhere: start from first principles, build the smallest working version, measure honestly, write it down.
+I came to computing through physics. Physics taught me to ask what a system does at its simplest, and computer science gave me a way to test the answer. A quantum program begins as an idea and ends as a pulse on a chip. Between the two sits a stack most people never see: a language, a compiler, a simulator, a debugger, a link to real hardware. I like building that stack, one layer at a time.
 
----
+That curiosity has taken me in a few connected directions:
 
-## Goal and progress
+- **Quantum software.** I designed a quantum programming language and toolchain, then built an IDE around it that can debug circuits gate by gate and send them to IBM Quantum hardware.
+- **AI from the ground up.** I've built a small GPT in plain PyTorch, with its own tokenizers, attention and training loop, because I want to understand models rather than only call them. I also work on retrieval-augmented generation and agents.
+- **Scientific computing.** I'm interested in turning observational data, such as NASA satellite rainfall, into models that can be tested.
+- **Full-stack products.** I build complete apps, from a collaborative trip planner to developer tools, because a good idea needs an interface people can use.
 
-**Goal:** become a research-oriented engineer who works across quantum computing, AI and computational science, and who can take an idea all the way from equations to a tool other people can use.
+My process is simple: understand the problem, model it, build the smallest working version, measure it honestly, and write it down. I value clear technical writing, reproducible experiments and honest reporting of limitations.
 
-**How the pieces connect.** This is the path a program takes through the quantum tooling I've built:
+Outside the terminal, I share science and space content on YouTube and Instagram, because explaining an idea is the fastest way to find out whether I really understand it.
 
-```mermaid
-flowchart LR
-    A[QuCPL program] --> B[Parser and compiler]
-    B --> C[OpenQASM 3.0]
-    C --> D[Qiskit simulator<br/>ideal or noisy]
-    C --> E[IBM Quantum hardware]
-    D --> F[Statevector, histograms,<br/>circuit diagrams]
-    E --> F
-```
-
-**Where things stand:**
-
-| Track | What exists today | Status |
-|---|---|---|
-| Quantum language and compiler | QUCPL, with six weekly build stages, a final project, Bloch-sphere visuals, a teleportation demo and an OpenQASM converter | Built, [live demo](https://my-qucpl.vercel.app) |
-| Quantum development environment | QUICKIDE 2.0, a full-stack IDE with gate-level debugging and IBM Quantum job submission | Built (v2.0) |
-| Production AI backend | Prod-API-RAG | Public repository |
-| Quantum experiments | Quantum-Projects | Public repository, growing |
-| Vision, space energy, data, robotics | See [research tracks](#research-tracks) | Exploring |
+**What I'm looking for:** research internships, lab collaborations and projects where strong fundamentals meet real implementation, especially in quantum computing, AI for science and scientific software.
 
 ---
 
-## Featured work
+## Projects
 
-### ⚛️ QUCPL: a quantum programming language and toolchain
+Each entry links to its repository.
 
-A custom-designed language with a compiler, simulator, visualizer and OpenQASM interoperability. It grew out of a six-week build plan and a final project, and includes Bloch-sphere visualizations, a teleportation example and a format converter.
-
-[Repository](https://github.com/tejastro123/MY-QUCPL) · [Live demo](https://my-qucpl.vercel.app)
-
----
-
-### ⚡ QUICKIDE 2.0: an IDE for quantum circuits
-
-A full-stack environment for writing, debugging, simulating and running quantum programs written in QuCPL.
-
-- **Editor:** Monaco-based, with QuCPL syntax highlighting and gate-level autocomplete.
-- **Debugger:** step through a circuit and inspect the statevector and amplitudes after each gate.
-- **Simulation:** ideal or noisy (hardware-style noise models), with automatic transpilation to OpenQASM 3.0.
-- **Hardware:** submit jobs to IBM Quantum processors and track results from a job dashboard.
-- **Stack:** React · Node.js/Express · Flask with Qiskit · MongoDB · JWT authentication · Docker · GitHub Actions.
-
-```
-// A Bell state in QuCPL
-qubit q0, q1;
-qop h q0;
-qop cx q0, q1;
-measure q0, q1 -> c0, c1;
-```
-
-[Repository](https://github.com/tejastro123/QUICKIDE)
-
----
-
-### 🧠 Prod-API-RAG: retrieval-augmented generation as an API
-
-A production-oriented RAG service, focused on turning a language-model prototype into something that can be called, tested and deployed.
-
-[Repository](https://github.com/tejastro123/Prod-API-RAG)
-
----
-
-### 🔬 Quantum-Projects: a lab notebook in code
-
-Circuits, algorithms and experiments collected in one place, added to as I learn.
-
-[Repository](https://github.com/tejastro123/Quantum-Projects)
+| Project | What it is |
+|---|---|
+| [**MY-QUCPL**](https://github.com/tejastro123/MY-QUCPL) ([live](https://my-qucpl.vercel.app)) | A custom quantum programming language and toolchain with compilation, simulation, visualization and OpenQASM interoperability. |
+| [**QUICKIDE**](https://github.com/tejastro123/QUICKIDE) | A full-stack IDE for writing, debugging and simulating quantum programs, with IBM Quantum hardware support. |
+| [**Quantum-Projects**](https://github.com/tejastro123/Quantum-Projects) | A collection of quantum computing projects and experiments. |
+| [**BasicGPT**](https://github.com/tejastro123/BasicGPT) | A small GPT-style transformer built from scratch in PyTorch, with tokenizers, training, fine-tuning and a web demo. |
+| [**Prod-API-RAG**](https://github.com/tejastro123/Prod-API-RAG) | A production-oriented retrieval-augmented generation (RAG) API. |
+| [**PersonalRAG**](https://github.com/tejastro123/PersonalRAG) | A personal retrieval-augmented generation project. |
+| [**GenAI_Agents**](https://github.com/tejastro123/GenAI_Agents) | Generative-AI agent experiments. |
+| [**IMGgen**](https://github.com/tejastro123/IMGgen) | An image-generation project. |
+| [**ML**](https://github.com/tejastro123/ML) | Machine learning practice and implementations. |
+| [**WebScrape**](https://github.com/tejastro123/WebScrape) | A web-scraping project. |
+| [**Rome-Ritual**](https://github.com/tejastro123/Rome-Ritual) ([live](https://rome-ritual.vercel.app)) | Roam & Ritual, a collaborative trip planner and installable web app for coffee-shop crawls and temple mornings. |
 
 ---
 
 ## Research tracks
 
-These are directions I'm actively exploring. They are earlier-stage than the projects above, and I label them that way on purpose.
+Directions I'm actively exploring. They are earlier-stage than the projects above.
 
-| Track | Question behind it | Status |
-|---|---|---|
-| **VisionPilot AI** | How far can a custom CNN go, and what do VGG, ResNet and MobileNet-style designs buy under limited GPU memory? | Exploring (PyTorch) |
-| **Space-Based Solar Power** | What do wireless power transmission, rectenna arrays and energy conversion look like as a computational model? | Exploring |
-| **NASA GPM IMERG** | Can daily satellite rainfall be turned into district-level statistics and anomalies for Telangana? | Exploring (NetCDF, Python) |
-| **AetherAI** | How should tool-using agents and retrieval workflows be coordinated and observed? | Exploring |
-| **ECG machine learning** | How reliably can signals be classified, and how should models be evaluated? | Exploring |
-| **AURORA robotics** | Can a research mobile robot be developed simulation-first? | Exploring |
-
----
-
-## The map
+| Track | Question behind it |
+|---|---|
+| **VisionPilot AI** | How far can a custom CNN go, and what do VGG, ResNet and MobileNet-style designs buy under limited GPU memory? |
+| **Space-Based Solar Power** | What do wireless power transmission, rectenna arrays and energy conversion look like as a computational model? |
+| **NASA GPM IMERG** | Can daily satellite rainfall become district-level statistics and anomalies for Telangana? |
+| **AetherAI** | How should tool-using agents and retrieval workflows be coordinated and observed? |
+| **ECG machine learning** | How reliably can signals be classified, and how should models be evaluated? |
+| **AURORA robotics** | Can a research mobile robot be developed simulation-first? |
 
 <div align="center">
 <img src="assets/research-map.svg" alt="Computation at the centre, linked to artificial intelligence, quantum computing, scientific computing, systems engineering and space technology." width="100%" />
@@ -137,8 +91,6 @@ These are directions I'm actively exploring. They are earlier-stage than the pro
 
 ## Toolkit
 
-I choose tools to fit the problem. These are the ones my projects actually use.
-
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,pytorch,opencv,react,nodejs,fastapi,flask,mongodb,docker,git,github,linux,vercel&theme=dark" alt="Python, C++, JavaScript, TypeScript, PyTorch, OpenCV, React, Node.js, FastAPI, Flask, MongoDB, Docker, Git, GitHub, Linux, Vercel" />
 </p>
@@ -152,8 +104,6 @@ I choose tools to fit the problem. These are the ones my projects actually use.
 <div align="center">
 <img src="assets/build-pipeline.svg" alt="Understand, model, implement, measure, document, then loop back to understand." width="100%" />
 </div>
-
-I value clear technical writing, reproducible experiments, useful abstractions and honest reporting of limitations.
 
 ---
 
@@ -188,7 +138,7 @@ I value clear technical writing, reproducible experiments, useful abstractions a
 
 ## Let's build something meaningful
 
-If you run a lab, lead a research group, or are building something at the edge of quantum, AI or scientific software, I'd like to hear from you. I'm looking for projects that pair strong fundamentals with real implementation, and I bring code that already runs.
+If you run a lab, lead a research group, or are building something at the edge of quantum, AI or scientific software, I'd like to hear from you.
 
 <div align="center">
 
@@ -203,9 +153,7 @@ If you run a lab, lead a research group, or are building something at the edge o
 
 ## Beyond the terminal
 
-I also explain technical ideas and share space and science content.
-
-[YouTube](https://www.youtube.com/@MELLIMPUDITEJAS-em9ed) · [Instagram @tejas_astro_x](https://www.instagram.com/tejas_astro_x/)
+Science and space content: [YouTube](https://www.youtube.com/@MELLIMPUDITEJAS-em9ed) · [Instagram @tejas_astro_x](https://www.instagram.com/tejas_astro_x/)
 
 <div align="center">
 
@@ -213,6 +161,3 @@ I also explain technical ideas and share space and science content.
 &mdash; Carl Sagan
 
 </div>
-=======
-
->>>>>>> 6cdb48a8a1f3477e88b781d4a29c88251212aa0e
